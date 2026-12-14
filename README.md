@@ -14,6 +14,6 @@ Here's some things I've made that you might like:
 
 - 🔭 Currently building CampusCare, my final year project, and getting a React Native app through Play Store closed testing
 - 🌱 Learning my way around the different AI tools, along with web animation and shaders, mostly by rebuilding my own portfolio until it behaves
-- 📫 Open to remote roles, [email](mailto:justmaazkhan@gmail.com), [LinkedIn](https://www.linkedin.com/in/maaz-n/) or [X](https://www.x.com/maaz_nm/) both reach me
+- 📫 Open to remote roles, [email](mailto:justmaazkhan@gmail.com), [LinkedIn](https://www.linkedin.com/in/maaz-n/) or [X](https://www.x.com/maaz_nm/) all reach me
 
 The polished version of all this lives at [maaznaeem.dev](https://maaznaeem.dev). This page is the workshop.
