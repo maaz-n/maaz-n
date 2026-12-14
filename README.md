@@ -13,7 +13,7 @@ Here's some things I've made that you might like:
 <img src="./divider-dashed.svg" alt="" width="100%" height="2" />
 
 - 🔭 Currently building CampusCare, my final year project, and getting a React Native app through Play Store closed testing
-- 🌱 Learning my way around the different AI tools, along with web animation and shaders, mostly by rebuilding my own portfolio until it behaves
+- 🌱 Learning my way around the different AI tools, along with web animation and shaders
 - 📫 Open to remote roles, [email](mailto:justmaazkhan@gmail.com), [LinkedIn](https://www.linkedin.com/in/maaz-n/) or [X](https://www.x.com/maaz_nm/) all reach me
 
 The polished version of all this lives at [maaznaeem.dev](https://maaznaeem.dev). This page is the workshop.
